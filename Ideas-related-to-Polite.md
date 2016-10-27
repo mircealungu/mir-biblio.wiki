@@ -9,3 +9,6 @@ Stephen Wolfram
 <https://www.edge.org/conversation/stephen_wolfram-the-ark-of-ai>
 
 Is there a reference for - ``decisions are made to ease the language implementation''? 
+
+> Programs must be written for people to read, and only incidentally for machines to execute. — Abelson & Sussman!!!, Structure and Interpretation of Computer Programs <http://python.net/~goodger/projects/pycon/2007/idiomatic/handout.html>
+
