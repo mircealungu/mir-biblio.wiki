@@ -12,8 +12,10 @@ Is there a reference for - ``decisions are made to ease the language implementat
 
 > Programs must be written for people to read, and only incidentally for machines to execute. — Abelson & Sussman!!!, Structure and Interpretation of Computer Programs <http://python.net/~goodger/projects/pycon/2007/idiomatic/handout.html>
 
-
-
+### Project Ideas
 Comparing Polite with Other Languages
 One way to do it, using [Rosetta Code](http://rosettacode.org/wiki/Rosetta_Code:Add_a_Language)
+
+
+
 
