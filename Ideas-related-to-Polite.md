@@ -15,5 +15,5 @@ Is there a reference for - ``decisions are made to ease the language implementat
 
 
 Comparing Polite with Other Languages
-One way to do it, using [Rosetta Code| http://rosettacode.org/wiki/Rosetta_Code:Add_a_Language]
+One way to do it, using [http://rosettacode.org/wiki/Rosetta_Code:Add_a_Language|Rosetta Code]
 
