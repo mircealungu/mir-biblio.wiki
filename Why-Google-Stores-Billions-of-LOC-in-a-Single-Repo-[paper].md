@@ -1,21 +1,18 @@
 
 As of 2016 google has a 2 billion LOC codebase
 
-Trunk based development = developers collaborate on code in a single branch called ‘trunk’ 
-
-When new features are developed, they still get pushed to trunk, but are hidden behind a feature flag
+The call their model *Trunk based development*: developers collaborate on code in a single branch called ‘trunk’ . When new features are developed, they still get pushed to trunk, but are hidden behind a feature flag
   * avoids the need for a development branch
   * turning features on and off via configuration
   * eventually flags are retired
   * allows easy going back to previous version if problems
 
-Own version control tool: Piper
-
-Simplifies Upstream--Downstream Awareness
+Advantages: 
+1. Simplifies Upstream--Downstream Awareness
 
 > Developers must be able to explore the codebase, find relevant libraries, and see how to use them and who wrote them. Library authors often need to see how their APIs are being used. 
 
-Enables tooling (E.g. Clipper) for removing unneeded dependencies:
+2. Enables tooling (E.g. Clipper) for removing unneeded dependencies (because they can do better dead code detection):
 
 > Several efforts at Google have sought to rein in unnecessary dependencies. Tooling exists to help identify and remove unused dependencies, or dependencies linked into the product binary for historical or accidental reasons, that are not needed. Tooling also exists to identify underutilized dependencies, or dependencies on large libraries that are mostly unneeded, as candidates for refactoring.
 
