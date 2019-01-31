@@ -2,12 +2,12 @@
 As of 2016 google has a 2 billion LOC codebase. Manages everything in one shared repository with their own tool called Piper. 
 
 The call their model *Trunk based development*: developers collaborate on code in a single branch called ‘trunk’ . When new features are developed, they still get pushed to trunk, but are hidden behind a feature flag
-  * avoids the need for a development branch
+  * avoids the need for a development branch. Advantages of trunk-based dev: 
   * turning features on and off via configuration
   * eventually flags are retired
   * allows easy going back to previous version if problems
 
-Advantages: 
+Advantages of single big repository: 
 1. Simplifies Upstream--Downstream Awareness
 
 > Developers must be able to explore the codebase, find relevant libraries, and see how to use them and who wrote them. Library authors often need to see how their APIs are being used. 
