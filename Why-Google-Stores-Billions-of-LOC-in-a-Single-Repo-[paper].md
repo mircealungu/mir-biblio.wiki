@@ -22,7 +22,6 @@ Enables tooling (E.g. Clipper) for removing unneeded dependencies:
 
 
 More to read: 
-- Advantages and Disadvantages of a Monolithic Code Base -- SEIP 2018 - https://ai.google/research/pubs/pub47040
+- [https://ai.google/research/pubs/pub47040](Advantages and Disadvantages of a Monolithic Code Base) -- SEIP 2018-
+- [Searching for Build Debt: Experiences Managing Technical Debt at Google](https://ai.google/research/pubs/pub37755)
 - https://trunkbaseddevelopment.com/
-- [Advantages and Disadvantages of a Monolithic Codebase
-](https://ai.google/research/pubs/pub37755)
