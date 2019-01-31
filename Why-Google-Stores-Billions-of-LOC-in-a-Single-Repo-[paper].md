@@ -1,5 +1,5 @@
 
-As of 2016 google has a 2 billion LOC codebase
+As of 2016 google has a 2 billion LOC codebase. Manages everything in one shared repository with their own tool called Piper. 
 
 The call their model *Trunk based development*: developers collaborate on code in a single branch called ‘trunk’ . When new features are developed, they still get pushed to trunk, but are hidden behind a feature flag
   * avoids the need for a development branch
